@@ -1,0 +1,29 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.status-badge--queued {
+  color: #80621e;
+  background-color: #f5e8c5;
+}
+
+.status-badge--running {
+  color: #2456a6;
+  background-color: #dce8fa;
+}
+
+.status-badge--succeeded {
+  color: #26734d;
+  background-color: #dcefe4;
+}
+
+.status-badge--failed {
+  color: #a33b36;
+  background-color: #f8dfdc;
+}

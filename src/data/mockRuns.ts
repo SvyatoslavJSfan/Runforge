@@ -1,0 +1,92 @@
+
+import type { Run } from '../types/run';
+
+export const mockRuns: Run[] = [
+  {
+    id: 'run-001',
+    name: 'Auth refactor',
+    repository: 'web-platform',
+    branch: 'feature/auth-refactor',
+    status: 'running',
+    createdAt: '2026-12-01T10:30:00Z',
+    logs: [
+      'Initializing agent...',
+      'Analyzing authentication module...',
+      'Refactoring token validation...',
+      'Running tests...',
+    ],
+  },
+  {
+    id: 'run-002',
+    name: 'Fix checkout tests',
+    repository: 'payments',
+    branch: 'fix/checkout-tests',
+    status: 'succeeded',
+    createdAt: '2026-12-01T09:15:00Z',
+    durationSeconds: 145,
+    logs: [
+      'Initializing agent...',
+      'Analyzing checkout tests...',
+      'Fixing failing assertions...',
+      'All tests passed.',
+    ],
+    result: 'Successfully fixed checkout tests. All 24 tests passed.',
+  },
+  {
+    id: 'run-003',
+    name: 'Update dependencies',
+    repository: 'api-service',
+    branch: 'chore/update-dependencies',
+    status: 'queued',
+    createdAt: '2026-12-01T11:00:00Z',
+    logs: [
+      'Run created.',
+      'Waiting for an available execution slot...',
+    ],
+  },
+  {
+    id: 'run-004',
+    name: 'Optimize database queries',
+    repository: 'analytics',
+    branch: 'feature/query-optimization',
+    status: 'failed',
+    createdAt: '2026-12-01T08:20:00Z',
+    durationSeconds: 87,
+    logs: [
+      'Initializing agent...',
+      'Analyzing database queries...',
+      'Applying query optimization...',
+      'Error: Database connection timeout.',
+    ],
+    result: 'Execution failed: database connection timeout.',
+  },
+  {
+    id: 'run-005',
+    name: 'Add user notifications',
+    repository: 'web-platform',
+    branch: 'feature/notifications',
+    status: 'succeeded',
+    createdAt: '2026-11-30T16:45:00Z',
+    durationSeconds: 212,
+    logs: [
+      'Initializing agent...',
+      'Creating notification components...',
+      'Adding notification API integration...',
+      'Running tests...',
+      'All tests passed.',
+    ],
+    result: 'Notification functionality implemented successfully.',
+  },
+  {
+    id: 'run-006',
+    name: 'Refactor payment service',
+    repository: 'payments',
+    branch: 'refactor/payment-service',
+    status: 'queued',
+    createdAt: '2026-11-30T14:10:00Z',
+    logs: [
+      'Run created.',
+      'Waiting for execution...',
+    ],
+  },
+];

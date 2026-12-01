@@ -1,0 +1,161 @@
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  width: 240px;
+  height: 100vh;
+  flex-shrink: 0;
+  padding: 24px 16px;
+  background: #172b4d;
+  color: #e7edf5;
+}
+
+.sidebar__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px;
+  margin-bottom: 48px;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.sidebar__logo-mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #e5b95c;
+  color: #172b4d;
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar__section-label {
+  padding: 0 12px;
+  margin-bottom: 10px;
+  color: #8fa4c2;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.sidebar__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  font-size: 14px;
+}
+
+.sidebar__item--active {
+  background: #29436b;
+  color: #fff;
+  font-weight: 600;
+}
+
+.sidebar__item-indicator {
+  width: 7px;
+  height: 7px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+}
+
+.sidebar__item--active .sidebar__item-indicator {
+  border-color: #e5b95c;
+  background: #e5b95c;
+}
+
+.sidebar__footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding: 16px 8px 0;
+  border-top: 1px solid #354c6d;
+}
+
+.sidebar__avatar {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #e5b95c;
+  color: #172b4d;
+  font-weight: 700;
+}
+
+.sidebar__footer div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12px;
+}
+
+.sidebar__footer div span {
+  color: #8fa4c2;
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 190px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 16px;
+  }
+
+  .sidebar__logo {
+    margin-bottom: 16px;
+  }
+
+  .sidebar__nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  }
+
+  .sidebar__section-label {
+    display: none;
+  }
+
+  .sidebar__item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  }
+
+  .sidebar__footer {
+    display: none;
+  }
+}
